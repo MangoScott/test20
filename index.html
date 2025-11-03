@@ -14,8 +14,8 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
-            color: #1a1a1a;
-            background: #ffffff;
+            color: #0a0a0a;
+            background: #fafafa;
             overflow-x: hidden;
         }
 
@@ -24,10 +24,9 @@
             position: fixed;
             top: 0;
             width: 100%;
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
+            background: #0a0a0a;
             z-index: 1000;
-            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            border-bottom: 3px solid #00ff88;
         }
 
         .nav-container {
@@ -40,10 +39,11 @@
         }
 
         .logo {
-            font-size: 1.4rem;
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            color: #1a1a1a;
+            font-size: 1.6rem;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            color: #00ff88;
+            text-transform: uppercase;
         }
 
         .nav-links {
@@ -54,157 +54,232 @@
 
         .nav-links a {
             text-decoration: none;
-            color: #1a1a1a;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: opacity 0.3s ease;
+            color: white;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: color 0.3s ease;
         }
 
         .nav-links a:hover {
-            opacity: 0.6;
+            color: #00ff88;
         }
 
         .cta-button {
-            background: #1a1a1a;
-            color: white;
-            padding: 0.75rem 1.75rem;
-            border-radius: 50px;
+            background: #00ff88;
+            color: #0a0a0a;
+            padding: 0.8rem 2rem;
+            border-radius: 0;
             text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: transform 0.2s ease, background 0.3s ease;
+            font-weight: 800;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: all 0.3s ease;
+            border: 3px solid #00ff88;
         }
 
         .cta-button:hover {
-            transform: translateY(-2px);
-            background: #333;
+            background: transparent;
+            color: #00ff88;
         }
 
         /* Hero Section */
         .hero {
             margin-top: 80px;
-            min-height: 90vh;
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            padding: 0;
+            background: #0a0a0a;
+            position: relative;
+        }
+
+        .hero-left {
+            padding: 6rem 6rem 6rem 8rem;
+            background: #0a0a0a;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero-right {
+            background: #00ff88;
+            height: 100%;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 4rem 3rem;
-            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            position: relative;
+            overflow: hidden;
         }
 
-        .hero-content {
-            max-width: 1200px;
-            text-align: center;
+        .hero-right::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(45deg, transparent 30%, rgba(0, 0, 0, 0.05) 30%, rgba(0, 0, 0, 0.05) 70%, transparent 70%),
+                linear-gradient(-45deg, transparent 30%, rgba(0, 0, 0, 0.05) 30%, rgba(0, 0, 0, 0.05) 70%, transparent 70%);
+            background-size: 60px 60px;
         }
 
-        .hero-subtitle {
-            font-size: 1rem;
-            font-weight: 600;
-            letter-spacing: 0.15em;
+        .hero-label {
+            font-size: 0.85rem;
+            font-weight: 900;
+            letter-spacing: 0.3em;
             text-transform: uppercase;
-            color: #666;
+            color: #00ff88;
             margin-bottom: 2rem;
         }
 
         .hero-title {
-            font-size: clamp(3rem, 8vw, 7rem);
-            font-weight: 800;
-            line-height: 1.1;
-            letter-spacing: -0.03em;
-            margin-bottom: 2rem;
-            color: #1a1a1a;
+            font-size: clamp(3rem, 6vw, 6rem);
+            font-weight: 900;
+            line-height: 0.95;
+            letter-spacing: -0.04em;
+            margin-bottom: 2.5rem;
+            color: white;
+            text-transform: uppercase;
+        }
+
+        .hero-title span {
+            display: block;
+            color: #00ff88;
         }
 
         .hero-description {
-            font-size: 1.35rem;
-            line-height: 1.6;
-            color: #555;
-            max-width: 800px;
-            margin: 0 auto 3rem;
-            font-weight: 400;
+            font-size: 1.15rem;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 500px;
+            margin-bottom: 3rem;
         }
 
         .hero-buttons {
             display: flex;
             gap: 1.5rem;
-            justify-content: center;
             flex-wrap: wrap;
         }
 
         .primary-button {
-            background: #1a1a1a;
-            color: white;
-            padding: 1.2rem 3rem;
-            border-radius: 50px;
+            background: #00ff88;
+            color: #0a0a0a;
+            padding: 1.3rem 3rem;
+            border: 3px solid #00ff88;
             text-decoration: none;
-            font-weight: 600;
-            font-size: 1.1rem;
-            transition: transform 0.2s ease, box-shadow 0.3s ease;
+            font-weight: 900;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: all 0.3s ease;
             display: inline-block;
         }
 
         .primary-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            background: transparent;
+            color: #00ff88;
+            transform: translateX(5px);
         }
 
         .secondary-button {
             background: transparent;
-            color: #1a1a1a;
-            padding: 1.2rem 3rem;
-            border: 2px solid #1a1a1a;
-            border-radius: 50px;
+            color: white;
+            padding: 1.3rem 3rem;
+            border: 3px solid white;
             text-decoration: none;
-            font-weight: 600;
-            font-size: 1.1rem;
+            font-weight: 900;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
             transition: all 0.3s ease;
             display: inline-block;
         }
 
         .secondary-button:hover {
-            background: #1a1a1a;
-            color: white;
+            background: white;
+            color: #0a0a0a;
+            transform: translateX(5px);
+        }
+
+        .hero-graphic {
+            font-size: 20rem;
+            font-weight: 900;
+            color: rgba(0, 0, 0, 0.1);
+            line-height: 1;
+            user-select: none;
         }
 
         /* About Section */
         .about {
-            padding: 8rem 3rem;
+            padding: 8rem 8rem;
             background: white;
+            border-top: 8px solid #0a0a0a;
+            border-bottom: 8px solid #0a0a0a;
         }
 
-        .about-container {
-            max-width: 1000px;
+        .about-grid {
+            max-width: 1400px;
             margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 6rem;
+            align-items: start;
+        }
+
+        .about-left {
+            position: sticky;
+            top: 120px;
+        }
+
+        .section-number {
+            font-size: 8rem;
+            font-weight: 900;
+            line-height: 1;
+            color: #00ff88;
+            margin-bottom: 1rem;
         }
 
         .section-label {
-            font-size: 0.9rem;
-            font-weight: 700;
-            letter-spacing: 0.15em;
+            font-size: 0.85rem;
+            font-weight: 900;
+            letter-spacing: 0.3em;
             text-transform: uppercase;
-            color: #999;
-            margin-bottom: 1.5rem;
+            color: #0a0a0a;
         }
 
         .about-title {
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            font-weight: 800;
-            line-height: 1.2;
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            font-weight: 900;
+            line-height: 1.1;
             letter-spacing: -0.02em;
-            margin-bottom: 3rem;
-            color: #1a1a1a;
+            margin-bottom: 2.5rem;
+            color: #0a0a0a;
+            text-transform: uppercase;
         }
 
         .about-text {
-            font-size: 1.3rem;
+            font-size: 1.2rem;
             line-height: 1.8;
-            color: #555;
+            color: #333;
             margin-bottom: 2rem;
+        }
+
+        .about-text:last-child {
+            border-left: 5px solid #00ff88;
+            padding-left: 2rem;
+            font-weight: 600;
         }
 
         /* Services Section */
         .services {
-            padding: 8rem 3rem;
-            background: #fafafa;
+            padding: 8rem 8rem;
+            background: #0a0a0a;
         }
 
         .services-container {
@@ -213,68 +288,108 @@
         }
 
         .services-header {
-            text-align: center;
-            margin-bottom: 6rem;
+            margin-bottom: 5rem;
         }
 
         .services-title {
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            font-weight: 800;
-            line-height: 1.2;
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            font-weight: 900;
+            line-height: 1.1;
             letter-spacing: -0.02em;
             margin-bottom: 1.5rem;
-            color: #1a1a1a;
+            color: white;
+            text-transform: uppercase;
         }
 
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 3rem;
+        .services-title span {
+            color: #00ff88;
         }
 
-        .service-card {
-            background: white;
-            padding: 3rem;
-            border-radius: 16px;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .service-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
-        }
-
-        .service-icon {
-            width: 60px;
-            height: 60px;
-            background: #1a1a1a;
-            border-radius: 12px;
+        .services-list {
             display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .service-item {
+            border-top: 3px solid rgba(255, 255, 255, 0.1);
+            padding: 3rem 0;
+            display: grid;
+            grid-template-columns: 100px 1fr 2fr;
+            gap: 3rem;
             align-items: center;
-            justify-content: center;
-            margin-bottom: 2rem;
-            font-size: 1.8rem;
+            transition: all 0.3s ease;
+        }
+
+        .service-item:last-child {
+            border-bottom: 3px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .service-item:hover {
+            padding-left: 2rem;
+            border-color: #00ff88;
+        }
+
+        .service-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #00ff88;
         }
 
         .service-name {
-            font-size: 1.6rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-            color: #1a1a1a;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: -0.01em;
         }
 
         .service-description {
             font-size: 1.05rem;
             line-height: 1.7;
-            color: #666;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 6rem 8rem;
+            background: #00ff88;
+        }
+
+        .stats-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 4rem;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 5rem;
+            font-weight: 900;
+            line-height: 1;
+            color: #0a0a0a;
+            margin-bottom: 1rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #0a0a0a;
         }
 
         /* CTA Section */
         .cta-section {
-            padding: 8rem 3rem;
-            background: #1a1a1a;
-            color: white;
+            padding: 10rem 8rem;
+            background: white;
             text-align: center;
+            border-top: 8px solid #0a0a0a;
         }
 
         .cta-content {
@@ -283,83 +398,108 @@
         }
 
         .cta-title {
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            font-weight: 800;
-            line-height: 1.2;
-            letter-spacing: -0.02em;
-            margin-bottom: 2rem;
+            font-size: clamp(3rem, 5vw, 5rem);
+            font-weight: 900;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            margin-bottom: 2.5rem;
+            color: #0a0a0a;
+            text-transform: uppercase;
+        }
+
+        .cta-title span {
+            color: #00ff88;
         }
 
         .cta-text {
-            font-size: 1.3rem;
+            font-size: 1.25rem;
             line-height: 1.7;
-            color: rgba(255, 255, 255, 0.8);
-            margin-bottom: 3rem;
+            color: #333;
+            margin-bottom: 3.5rem;
         }
 
-        .cta-white-button {
-            background: white;
-            color: #1a1a1a;
-            padding: 1.2rem 3rem;
-            border-radius: 50px;
+        .cta-large-button {
+            background: #0a0a0a;
+            color: #00ff88;
+            padding: 1.8rem 4rem;
+            border: 3px solid #0a0a0a;
             text-decoration: none;
-            font-weight: 600;
-            font-size: 1.1rem;
-            transition: transform 0.2s ease, box-shadow 0.3s ease;
+            font-weight: 900;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: all 0.3s ease;
             display: inline-block;
         }
 
-        .cta-white-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 20px 40px rgba(255, 255, 255, 0.2);
+        .cta-large-button:hover {
+            background: #00ff88;
+            color: #0a0a0a;
+            border-color: #00ff88;
         }
 
         /* Footer */
         footer {
-            padding: 4rem 3rem 2rem;
+            padding: 4rem 8rem 3rem;
             background: #0a0a0a;
             color: rgba(255, 255, 255, 0.6);
+            border-top: 3px solid #00ff88;
         }
 
         .footer-container {
             max-width: 1400px;
             margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 2rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 4rem;
         }
 
         .footer-logo {
-            font-size: 1.3rem;
-            font-weight: 700;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: #00ff88;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .footer-tagline {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.95rem;
+        }
+
+        .footer-section h4 {
+            font-size: 0.85rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
             color: white;
+            margin-bottom: 1.5rem;
         }
 
         .footer-links {
-            display: flex;
-            gap: 2rem;
             list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
         }
 
         .footer-links a {
             color: rgba(255, 255, 255, 0.6);
             text-decoration: none;
             transition: color 0.3s ease;
+            font-weight: 600;
         }
 
         .footer-links a:hover {
-            color: white;
+            color: #00ff88;
         }
 
-        .footer-copyright {
-            width: 100%;
-            text-align: center;
-            margin-top: 3rem;
+        .footer-bottom {
+            margin-top: 4rem;
             padding-top: 2rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
-            font-size: 0.9rem;
+            text-align: center;
+            font-size: 0.85rem;
         }
 
         /* Mobile Menu */
@@ -369,10 +509,44 @@
             border: none;
             font-size: 1.5rem;
             cursor: pointer;
-            color: #1a1a1a;
+            color: white;
         }
 
         /* Responsive */
+        @media (max-width: 1024px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-right {
+                display: none;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .about-left {
+                position: static;
+            }
+
+            .service-item {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .stats-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
         @media (max-width: 768px) {
             .nav-container {
                 padding: 1rem 1.5rem;
@@ -386,14 +560,17 @@
                 display: block;
             }
 
-            .hero {
-                min-height: 80vh;
-                padding: 3rem 1.5rem;
+            .cta-button {
+                padding: 0.5rem 0.6rem;
+                font-size: 0.65rem;
+            }
+
+            .hero-left {
+                padding: 4rem 1.5rem;
             }
 
             .hero-buttons {
                 flex-direction: column;
-                align-items: stretch;
             }
 
             .primary-button,
@@ -404,27 +581,17 @@
 
             .about,
             .services,
+            .stats,
             .cta-section {
                 padding: 5rem 1.5rem;
             }
 
-            .services-grid {
-                grid-template-columns: 1fr;
-                gap: 2rem;
+            footer {
+                padding: 3rem 1.5rem 2rem;
             }
 
-            .service-card {
-                padding: 2rem;
-            }
-
-            .footer-container {
-                flex-direction: column;
-                text-align: center;
-            }
-
-            .footer-links {
-                flex-direction: column;
-                gap: 1rem;
+            .section-number {
+                font-size: 5rem;
             }
         }
     </style>
@@ -446,30 +613,42 @@
 
     <!-- Hero Section -->
     <section class="hero">
-        <div class="hero-content">
-            <div class="hero-subtitle">Coaching & Consulting</div>
-            <h1 class="hero-title">Purpose Has a Path</h1>
+        <div class="hero-left">
+            <div class="hero-label">Coaching & Consulting</div>
+            <h1 class="hero-title">
+                Purpose<br>
+                Has a<br>
+                <span>Path</span>
+            </h1>
             <p class="hero-description">
                 Let us help lead you in the right direction. We partner with organizations to achieve their goals through effective strategies and measurable, sustainable results.
             </p>
             <div class="hero-buttons">
-                <a href="#contact" class="primary-button">Start Your Journey</a>
-                <a href="#services" class="secondary-button">Our Services</a>
+                <a href="#contact" class="primary-button">Start Your Journey →</a>
+                <a href="#services" class="secondary-button">Explore Services</a>
             </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-graphic">→</div>
         </div>
     </section>
 
     <!-- About Section -->
     <section class="about" id="about">
-        <div class="about-container">
-            <div class="section-label">Who We Are</div>
-            <h2 class="about-title">Providing Some Direction</h2>
-            <p class="about-text">
-                Ideal Direction is a coaching and consulting firm dedicated to helping organizations achieve their goals through effective and efficient strategies. 
-            </p>
-            <p class="about-text">
-                We build a personable rapport with each client, offering a customized and impactful experience that stands out from competitors and delivers measurable, sustainable results.
-            </p>
+        <div class="about-grid">
+            <div class="about-left">
+                <div class="section-number">01</div>
+                <div class="section-label">Who We Are</div>
+            </div>
+            <div class="about-right">
+                <h2 class="about-title">Providing Some Direction</h2>
+                <p class="about-text">
+                    Ideal Direction is a coaching and consulting firm dedicated to helping organizations achieve their goals through effective and efficient strategies. 
+                </p>
+                <p class="about-text">
+                    We build a personable rapport with each client, offering a customized and impactful experience that stands out from competitors and delivers measurable, sustainable results.
+                </p>
+            </div>
         </div>
     </section>
 
@@ -477,31 +656,50 @@
     <section class="services" id="services">
         <div class="services-container">
             <div class="services-header">
-                <div class="section-label">What We Do</div>
-                <h2 class="services-title">Our Services</h2>
+                <div class="section-number" style="color: #00ff88;">02</div>
+                <div class="section-label" style="color: rgba(255,255,255,0.7);">What We Do</div>
+                <h2 class="services-title">Our <span>Services</span></h2>
             </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">🎯</div>
+            <div class="services-list">
+                <div class="service-item">
+                    <div class="service-number">01</div>
                     <h3 class="service-name">Strategic Consulting</h3>
                     <p class="service-description">
-                        Custom strategies designed to help your organization achieve its specific goals with measurable outcomes.
+                        Custom strategies designed to help your organization achieve its specific goals with measurable outcomes and sustainable growth.
                     </p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">💡</div>
+                <div class="service-item">
+                    <div class="service-number">02</div>
                     <h3 class="service-name">Executive Coaching</h3>
                     <p class="service-description">
-                        Personalized coaching to develop leadership capabilities and drive organizational transformation.
+                        Personalized coaching to develop leadership capabilities and drive organizational transformation through proven methodologies.
                     </p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">📊</div>
+                <div class="service-item">
+                    <div class="service-number">03</div>
                     <h3 class="service-name">Performance Optimization</h3>
                     <p class="service-description">
-                        Data-driven approaches to improve efficiency, streamline operations, and maximize results.
+                        Data-driven approaches to improve efficiency, streamline operations, and maximize results across your organization.
                     </p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Clients Served</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Success Rate</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">15+</div>
+                <div class="stat-label">Years Experience</div>
             </div>
         </div>
     </section>
@@ -509,26 +707,40 @@
     <!-- CTA Section -->
     <section class="cta-section" id="contact">
         <div class="cta-content">
-            <h2 class="cta-title">Ready to Find Your Direction?</h2>
+            <h2 class="cta-title">Ready to Find Your <span>Direction?</span></h2>
             <p class="cta-text">
-                Let's start a conversation about how we can help your organization achieve sustainable, measurable results.
+                Let's start a conversation about how we can help your organization achieve sustainable, measurable results through strategic guidance.
             </p>
-            <a href="mailto:info@idealdirection.org" class="cta-white-button">Get In Touch</a>
+            <a href="mailto:info@idealdirection.org" class="cta-large-button">Get In Touch →</a>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
         <div class="footer-container">
-            <div class="footer-logo">Ideal Direction</div>
-            <ul class="footer-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="footer-copyright">
-                © 2025 Ideal Direction. All rights reserved.
+            <div>
+                <div class="footer-logo">Ideal Direction</div>
+                <p class="footer-tagline">Purpose Has a Path</p>
             </div>
+            <div class="footer-section">
+                <h4>Navigate</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:info@idealdirection.org">Email Us</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 Ideal Direction. All rights reserved.
         </div>
     </footer>
 </body>
